@@ -1,0 +1,50 @@
+.guilds-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.guild-card { padding: 24px; display: flex; flex-direction: column; gap: 16px; }
+
+.guild-card-header { display: flex; align-items: flex-start; gap: 14px; }
+.guild-card-icon { font-size: 32px; flex-shrink: 0; }
+.guild-card-info { flex: 1; min-width: 0; }
+.guild-card-name {
+  font-family: var(--font-ui);
+  font-size: 14px;
+  letter-spacing: 2px;
+  color: var(--gold);
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.guild-card-date {
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: 11px;
+  color: var(--text-dim);
+}
+
+.guild-card-desc {
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: 13px;
+  color: var(--text-mid);
+  line-height: 1.65;
+  flex: 1;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.guild-card-meta { display: flex; flex-direction: column; gap: 8px; }
+
+.guild-members-bar { width: 100%; }
+
+.guild-card-actions {
+  display: flex; gap: 8px; flex-wrap: wrap;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+}

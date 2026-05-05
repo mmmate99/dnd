@@ -1,0 +1,158 @@
+.levelup-modal {
+  max-width: 580px;
+  width: 100%;
+}
+
+.levelup-header { text-align: center; margin-bottom: 20px; }
+.levelup-spark {
+  font-size: 36px;
+  display: block;
+  margin-bottom: 4px;
+  animation: pulse 1.2s ease-in-out infinite;
+}
+
+.levelup-points-bar {
+  display: flex; align-items: baseline; gap: 6px;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+.levelup-points-label {
+  font-family: var(--font-ui);
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--text-dim);
+}
+.levelup-points-val {
+  font-family: var(--font-display);
+  font-size: 36px;
+  color: var(--gold);
+  line-height: 1;
+  text-shadow: 0 0 20px rgba(201,168,76,0.5);
+}
+.levelup-points-total {
+  font-family: var(--font-ui);
+  font-size: 14px;
+  color: var(--text-dim);
+}
+
+.levelup-progress {
+  height: 3px;
+  background: rgba(0,0,0,0.4);
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+.levelup-progress-fill {
+  height: 100%;
+  background: linear-gradient(to right, var(--gold-dark), var(--gold));
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+/* Skill rows */
+.levelup-skills {
+  display: flex; flex-direction: column; gap: 10px;
+  margin-bottom: 20px;
+}
+.skill-row {
+  display: flex; align-items: center; gap: 14px;
+  background: rgba(0,0,0,0.25);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  transition: border-color var(--transition), background var(--transition);
+}
+.skill-row:hover { border-color: var(--border-hover); background: rgba(0,0,0,0.35); }
+
+.skill-row-left { display: flex; align-items: center; gap: 10px; flex: 1; min-width: 0; }
+.skill-row-icon { font-size: 22px; flex-shrink: 0; }
+.skill-row-info { display: flex; flex-direction: column; gap: 1px; }
+.skill-row-label {
+  font-family: var(--font-ui);
+  font-size: 11px; letter-spacing: 1.5px;
+  color: var(--parchment);
+}
+.skill-row-desc {
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: 10px; color: var(--text-dim);
+}
+
+.skill-row-right {
+  display: flex; flex-direction: column; gap: 6px;
+  align-items: flex-end;
+}
+
+.skill-bar-wrap { width: 100px; }
+.skill-bar-track {
+  position: relative;
+  height: 4px;
+  background: rgba(0,0,0,0.5);
+  border-radius: 2px;
+  overflow: visible;
+}
+.skill-bar-base {
+  position: absolute; left: 0; top: 0; bottom: 0;
+  background: var(--gold-dark);
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+.skill-bar-added {
+  position: absolute; top: 0; bottom: 0;
+  background: var(--gold-light);
+  border-radius: 0 2px 2px 0;
+  transition: width 0.2s ease, left 0.3s ease;
+  box-shadow: 0 0 6px rgba(240,208,128,0.7);
+}
+
+.skill-controls {
+  display: flex; align-items: center; gap: 8px;
+}
+.skill-btn {
+  width: 26px; height: 26px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: rgba(0,0,0,0.4);
+  color: var(--parchment);
+  font-size: 16px; line-height: 1;
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  transition: all var(--transition);
+  font-family: sans-serif;
+}
+.skill-btn:hover:not(:disabled) { border-color: var(--gold-dark); color: var(--gold); background: var(--gold-dim); }
+.skill-btn:disabled { opacity: 0.3; cursor: not-allowed; }
+.skill-btn.plus:not(:disabled):hover { background: rgba(201,168,76,0.2); }
+.skill-btn.minus:not(:disabled):hover { background: rgba(176,32,32,0.2); }
+
+.skill-val {
+  font-family: var(--font-display);
+  font-size: 18px;
+  color: var(--parchment);
+  min-width: 38px;
+  text-align: center;
+  line-height: 1;
+}
+.skill-added {
+  font-size: 11px;
+  color: var(--gold-light);
+  text-shadow: 0 0 8px rgba(240,208,128,0.7);
+  margin-left: 2px;
+}
+
+.levelup-actions {
+  display: flex; gap: 10px; align-items: center;
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+}
+
+.levelup-ready {
+  text-align: center;
+  margin-top: 12px;
+  font-family: var(--font-ui);
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--gold);
+  animation: pulse 1.5s ease-in-out infinite;
+}
